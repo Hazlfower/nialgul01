@@ -1,0 +1,15 @@
+{
+    "긍정":[{"name":"밝은","rule":5,"work":5,"exit":1,"app":5},
+            {"name":"친절한","rule":4,"work":3,"exit":2,"app":5},
+            {"name":"활기찬","rule":4,"work":4,"exit":2,"app":4},
+            {"name":"대담한","rule":2,"work":2,"exit":4,"app":3}
+        ],
+    "부정":[{"name":"분조장","rule":3,"work":3,"exit":5,"app":1},
+            {"name":"비관적인","rule":2,"work":1,"exit":4,"app":1},
+            {"name":"조용한","rule":5,"work":5,"exit":4,"app":4},
+            {"name":"소심한","rule":4,"work":4,"exit":2,"app":2}
+],
+    "이상":[{"name":"괴짜","rule":1,"work":4,"exit":2,"app":3},
+            {"name":"수상한","rule":5,"work":5,"exit":5,"app":5}
+        ]
+}

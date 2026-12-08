@@ -1,0 +1,61 @@
+{
+    "office":{
+        "character":[{"name":"하우프","job":"부장","danger":3,"id":1,"persona":"긍정"},
+                {"name":"아이","job":"팀장","danger":4,"id":2,"persona":"긍정"},
+                {"name":"실바","job":"청소부","danger":3,"id":3,"persona":"부정"},
+                {"name":"쿠기","job":"팀장","danger":5,"id":4,"persona":"부정"},
+                {"name":"에스","job":"사원","danger":3,"id":5,"persona":"긍정"},
+                {"name":"모드","job":"사원","danger":2,"id":6,"persona":"이상"},
+                {"name":"펜네","job":"사원","danger":1,"id":7,"persona":"이상"}
+            ]
+    },
+    "joson":{
+        "character":[{"name":"화요","job":"무관","danger":3,"id":8,"persona":"부정"},
+                {"name":"백설","job":"의원","danger":4,"id":9,"persona":"긍정"},
+                {"name":"이수","job":"광대","danger":3,"id":10,"persona":"긍정"},
+                {"name":"매화","job":"아가씨","danger":5,"id":11,"persona":"긍정"},
+                {"name":"이건","job":"왕","danger":3,"id":12,"persona":"이상"},
+                {"name":"백선","job":"호위무사","danger":2,"id":13,"persona":"부정"},
+                {"name":"아씨","job":"???","danger":1,"id":14,"persona":"이상"}
+            ]
+    },
+    "space":{
+        "character":[{"name":"나카에","job":"우주 경찰","danger":5,"id":15,"persona":"이상"},
+                {"name":"페이","job":"호텔 고객","danger":5,"id":16,"persona":"이상"},
+                {"name":"네이트","job":"호텔 직원","danger":1,"id":17,"persona":"긍정"},
+                {"name":"디멘시","job":"호텔 지배인","danger":4,"id":18,"persona":"부정"},
+                {"name":"플레트","job":"사원","danger":3,"id":19,"persona":"부정"},
+                {"name":"???","job":"호텔 VIP 고객","danger":4,"id":20,"persona":"긍정"},
+                {"name":"청소부 남매","job":"청소부","danger":3,"id":21,"persona":"이상"}
+            ]
+    },
+    "dobak":{
+        "character":[{"name":"몰티져스","job":"경비원","danger":3,"id":22,"persona":"부정"},
+                {"name":"빌리","job":"노숙자","danger":4,"id":23,"persona":"부정"},
+                {"name":"베르엘","job":"딜러","danger":3,"id":24,"persona":"부정"},
+                {"name":"사일리스","job":"바텐더","danger":5,"id":25,"persona":"부정"},
+                {"name":"딜런","job":"회사원","danger":3,"id":26,"persona":"부정"},
+                {"name":"브랜디","job":"도박장 단골","danger":2,"id":27,"persona":"긍정"},
+                {"name":"라키아","job":"도박장 직원","danger":1,"id":28,"persona":"부정"}
+            ]
+    },
+    "dragon":{
+        "character":[{"name":"마담 Q","job":"무직","danger":3,"id":29,"persona":"부정"},
+                {"name":"션 팅쉐","job":"정육점 직원","danger":4,"id":30,"persona":"이상"},
+                {"name":"손천화","job":"소설 작가","danger":3,"id":31,"persona":"부정"},
+                {"name":"샨 차즈위","job":"가게 직원","danger":5,"id":32,"persona":"부정"},
+                {"name":"진 웨이","job":"부랑자","danger":3,"id":33,"persona":"이상"},
+                {"name":"위안","job":"마피아","danger":2,"id":34,"persona":"이상"}
+            ]
+    },
+    "busy":{
+        "character":[{"name":"파킹","job":"주차요원","danger":3,"id":35,"persona":"부정"},
+                {"name":"압생트","job":"군인","danger":4,"id":36,"persona":"부정"},
+                {"name":"캣","job":"마스코트","danger":3,"id":37,"persona":"이상"},
+                {"name":"스쿠엘","job":"대학생","danger":5,"id":38,"persona":"부정"},
+                {"name":"크랩","job":"리듬게이머","danger":3,"id":39,"persona":"긍정"},
+                {"name":"요셉","job":"성당 신부","danger":2,"id":40,"persona":"긍정"},
+                {"name":"히즈미 루루","job":"학생","danger":1,"id":41,"persona":"긍정"}
+            ]
+    }
+}
